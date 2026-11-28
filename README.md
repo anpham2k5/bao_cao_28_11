@@ -21,7 +21,7 @@
 
 - Một mạch hạ áp ra 5V để cấp cho stm32
 - Một mạch hạ áp ra 7V để cấp cho servo
-#### Hình ảnh hệ thống
+#### Hình ảnh hệ thống sau cải tiến
 <p align="center">
   <img src="image/hethong.jpg" />
 </p>
