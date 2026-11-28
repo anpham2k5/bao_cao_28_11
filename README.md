@@ -28,4 +28,6 @@
 
 ### 2. Video thực tế
 - Trứng quay ngang
+https://github.com/user-attachments/assets/513eb90a-fee2-4d43-a1ca-3e9a9aa8497b
 - Trứng quay dọc
+- 
