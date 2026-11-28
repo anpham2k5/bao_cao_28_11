@@ -27,10 +27,10 @@
 </p>
 
 ### 2. Video thực tế
-- Trứng quay ngang
+- Trứng nằm ngang
 
 https://github.com/user-attachments/assets/513eb90a-fee2-4d43-a1ca-3e9a9aa8497b
 
-- Trứng quay dọc
+- Trứng nằm dọc
 
 https://github.com/user-attachments/assets/4fd34544-3bef-48c1-90be-21de08431bce
