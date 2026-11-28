@@ -1,0 +1,31 @@
+# Báo cáo tiến độ nghiên cứu ngày 28/11/2026
+## A. Công việc đã làm
+- Cải thiện hệ thống
+- Thay đổi bề mặt cảm biến
+## B. Khó Khăn
+## C. Báo cáo chi tiết 
+### 1. Các chi tiết cải tiến
+#### Bề mặt gắp vật
+<p align="center">
+  <img src="image/bemat_1.jpg" width="45%" />
+  <img src="image/bemat_2.jpg" width="45%" />
+</p>
+
+#### Nguồn cấp cho hệ thống và mạch hạ áp
+<p align="center">
+  <img src="image/nguon.jpg"/>
+</p>
+<p align="center">
+  <img src="image/ha_ap.jpg"/>
+</p>
+
+- Một mạch hạ áp ra 5V để cấp cho stm32
+- Một mạch hạ áp ra 7V để cấp cho servo
+#### Hình ảnh hệ thống
+<p align="center">
+  <img src="image/hethong.jpg" />
+</p>
+
+### 2. Video thực tế
+- Trứng quay ngang
+- Trứng quay dọc
