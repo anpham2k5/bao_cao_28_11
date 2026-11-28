@@ -1,6 +1,6 @@
 # Báo cáo tiến độ nghiên cứu ngày 28/11/2026
 ## A. Công việc đã làm
-- Cải thiện hệ thống
+- Cải thiện hệ thống gắp vật
 - Thay đổi bề mặt cảm biến
 ## B. Khó Khăn
 ## C. Báo cáo chi tiết 
