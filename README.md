@@ -32,4 +32,5 @@
 https://github.com/user-attachments/assets/513eb90a-fee2-4d43-a1ca-3e9a9aa8497b
 
 - Trứng quay dọc
-- 
+
+https://github.com/user-attachments/assets/4fd34544-3bef-48c1-90be-21de08431bce
